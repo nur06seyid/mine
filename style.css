@@ -1100,3 +1100,52 @@ body {
     .hero-content h1 { font-size: 40px; }
     .nav-links { display: none; } 
 }
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.menu{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.menu button{
+    border:none;
+    background:none;
+    cursor:pointer;
+    margin:0 10px;
+    color:#666;
+    font-size:16px;
+}
+
+.menu button:hover{
+    color:royalblue;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card p{
+    text-align:center;
+    padding:15px;
+}

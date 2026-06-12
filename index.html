@@ -42,41 +42,44 @@
         </div>
     </section>
     <section class="portfolio-section">
-    <h2 class="portfolio-title">Featured <span>Portfolio</span></h2>
-    
-    <div class="portfolio-filters">
-        <a href="#" class="active">All</a>
-        <a href="#">Packaging</a>
-        <a href="#">Mockup</a>
-        <a href="#">Typography</a>
-        <a href="#">Photography</a>
+   <h2>Featured <b>Portfolio</b></h2>
+
+<div class="menu">
+    <button onclick="filterItems('all')">All</button>
+    <button onclick="filterItems('packaging')">Packaging</button>
+    <button onclick="filterItems('mockup')">Mockup</button>
+    <button onclick="filterItems('typography')">Typography</button>
+    <button onclick="filterItems('photography')">Photography</button>
+</div>
+
+<div class="gallery">
+
+    <div class="card packaging">
+        <img src="https://picsum.photos/300/250?1">
+        <p>Creative Package Design</p>
     </div>
 
-    <div class="portfolio-grid">
-        <div class="portfolio-item">
-            <div class="image-box">
-                <img src="./square-box.png" alt="Work 1">
-            </div>
-            <h3>Square Box Mockup</h3>
-            <p>MOCKUP</p>
-        </div>
-
-        <div class="portfolio-item">
-            <div class="image-box">
-                <img src="./product-box.png" alt="Work 2">
-            </div>
-            <h3>Product Box Package Mockup</h3>
-            <p>MOCKUP</p>
-        </div>
-
-        <div class="portfolio-item">
-            <div class="image-box">
-                <img src="./creative-pack.png" alt="Work 3">
-            </div>
-            <h3>Creative Package Design</h3>
-            <p>PACKAGING</p>
-        </div>
+    <div class="card packaging">
+        <img src="https://picsum.photos/300/250?2">
+        <p>Packaging Brand</p>
     </div>
+
+    <div class="card mockup">
+        <img src="https://picsum.photos/300/250?3">
+        <p>Mobile Mockup</p>
+    </div>
+
+    <div class="card typography">
+        <img src="https://picsum.photos/300/250?4">
+        <p>Typography Design</p>
+    </div>
+
+    <div class="card photography">
+        <img src="https://picsum.photos/300/250?5">
+        <p>Photography Work</p>
+    </div>
+
+</div>
 </section>
 <section class="cases-section">
     <h2 class="cases-title">Featured <span>Case Studies</span></h2>
@@ -423,6 +426,6 @@
 <footer class="footer">
     <p>Copyright © 2026 All rights reserved | This template is made with ❤️ by <a href="#">Colorlib</a></p>
 </footer>
-
+<script src="./scrip.js"></script>
 </body>
 </html>
